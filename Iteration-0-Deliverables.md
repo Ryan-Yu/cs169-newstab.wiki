@@ -23,3 +23,15 @@ As a registered user
 I want my index page to show articles that were shared by people I’ve subscribed to  
 And in case I’m not subscribed to anyone or they haven’t posted many things  
 I want articles to be populated on my index page anyway, somewhat arbitrarily
+
+### Lo-fi mockups
+
+Index page
+
+![Index Page](http://i62.tinypic.com/15qstgy.png)
+
+"New Article" page
+
+Groups page
+
+Navigation bar
