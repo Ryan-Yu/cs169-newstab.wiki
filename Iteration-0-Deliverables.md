@@ -26,18 +26,18 @@ I want articles to be populated on my index page anyway, somewhat arbitrarily
 
 ### Lo-fi mockups
 
-Index page
+**Index page**
 
 [[ http://i62.tinypic.com/15qstgy.png | height = 500px ]]
 
-"New Article" page
+**"New Article" page**
 
 [[ http://i58.tinypic.com/29ene5s.png | height = 300px ]]
 
-Groups page
+**Groups page**
 
 [[ http://i57.tinypic.com/3qw5j.png | height = 300px ]]
 
-Navigation bar
+**Navigation bar**
 
 [[ http://i62.tinypic.com/5z13sk.png | height = 150px ]]
