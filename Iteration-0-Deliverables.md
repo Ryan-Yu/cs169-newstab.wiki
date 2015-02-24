@@ -28,16 +28,16 @@ I want articles to be populated on my index page anyway, somewhat arbitrarily
 
 Index page
 
-![Index Page](http://i62.tinypic.com/15qstgy.png)
+[[ http://i62.tinypic.com/15qstgy.png | height = 500px ]]
 
 "New Article" page
 
-![New Article](http://i58.tinypic.com/29ene5s.png)
+[[ http://i58.tinypic.com/29ene5s.png | height = 300px ]]
 
 Groups page
 
-![Groups](http://i57.tinypic.com/3qw5j.png)
+[[ http://i57.tinypic.com/3qw5j.png | height = 300px ]]
 
 Navigation bar
 
-![Navigation](http://i62.tinypic.com/5z13sk.png)
+[[ http://i62.tinypic.com/5z13sk.png | height = 150px ]]
