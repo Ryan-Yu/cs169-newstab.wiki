@@ -4,7 +4,7 @@
 
 ### Initial (basic) user stories
 
-_As a non-registered user_
+_As a non-registered user_\n
 _I want to visit the website and view articles with the highest view/like count on the index page_
 
 _As a non-registered user_
