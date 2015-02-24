@@ -13,9 +13,6 @@ I want to visit the website and have the option to sign up with or without a Fac
 As both a non-registered and registered user  
 I want to navigate to a registered user’s page and see all of their shared news articles
 
-As both a non-registered and registered user  
-I want to be able to search for users based on email and/or name
-
 As a registered user  
 I want to be able to “subscribe” to other users
 
