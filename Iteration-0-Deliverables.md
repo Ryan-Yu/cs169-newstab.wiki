@@ -32,6 +32,12 @@ Index page
 
 "New Article" page
 
+![New Article](http://i58.tinypic.com/29ene5s.png)
+
 Groups page
 
+![Groups](http://i57.tinypic.com/3qw5j.png)
+
 Navigation bar
+
+![Navigation](http://i62.tinypic.com/5z13sk.png)
