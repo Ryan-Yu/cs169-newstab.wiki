@@ -38,3 +38,7 @@ I want articles to be populated on my index page anyway, somewhat arbitrarily
 **Navigation bar**
 
 [[ http://i62.tinypic.com/5z13sk.png | height = 150px ]]
+
+### Pivotal Tracker Link
+
+[Click here!](https://www.pivotaltracker.com/n/projects/1283384)
