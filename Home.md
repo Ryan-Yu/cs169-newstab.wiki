@@ -1,1 +1,1 @@
-Welcome to the cs169-newstab wiki!
+This is the home page for the Spring 2015 CS169 **NewsTab** project!
